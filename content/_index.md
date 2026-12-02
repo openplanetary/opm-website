@@ -59,6 +59,30 @@ Web map interfaces using OPM basemaps.
 {{< cards >}}
 
   {{< card
+        link="https://geolibre.app/"
+        title="Geolibre"
+        subtitle="A free and open-source, lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data.."
+        image="images/geolibre.png"
+        imageStyle="object-fit:cover; aspect-ratio:16/9;"
+  >}}
+
+  {{< card
+        link="https://stacplanet.pdssp.eu/"
+        title="STAC Planet (beta)"
+        subtitle="Web interface to explore STAC collections of PDS and French scientific laboratories surface data for Mars, Mercury, Venus, the Moon, and Titan."
+        image="images/stacplanet.png"
+        imageStyle="object-fit:cover; aspect-ratio:16/9;"
+  >}}
+ 
+  {{< card
+        link="https://geosketch.io/moon/"
+        title="GeoSketch"
+        subtitle="Web interface for collaborative sharing of geospatial snippets via Qgis WKT copy-paste, supporting Earth, the Moon, and Mars planetary bodies."
+        image="images/geosketch_moon.png"
+        imageStyle="object-fit:cover; aspect-ratio:16/9;"
+  >}}
+
+  {{< card
         link="https://muted.uni-muenster.de"
         title="Multi-temporal Database of Planetary Image Data (MUTED)"
         subtitle="Web interface to identify the spatial and temporal coverage of planetary image data from Mars, Moon, and Mercury."
@@ -90,22 +114,6 @@ Web map interfaces using OPM basemaps.
         imageStyle="object-fit:cover; aspect-ratio:16/9;"
   >}}
 
-  {{< card
-        link="https://geosketch.io/moon/"
-        title="GeoSketch"
-        subtitle="Web interface for collaborative sharing of geospatial snippets via Qgis WKT copy-paste, supporting Earth, the Moon, and Mars planetary bodies."
-        image="images/geosketch_moon.png"
-        imageStyle="object-fit:cover; aspect-ratio:16/9;"
-  >}}
- 
-  {{< card
-        link="https://pdssp.ias.universite-paris-saclay.fr"
-        title="Pôle de Données et Services Surfaces Planétaires (PDSSP)"
-        subtitle="Web interface for accessing, visualising, and analysing planetary science data distributed across French's laboratories."
-        image="images/pdssp.png"
-        imageStyle="object-fit:cover; aspect-ratio:16/9;"
-  >}}
-  
 {{< /cards >}}
 
 <div class="hx:mt-12"></div>
